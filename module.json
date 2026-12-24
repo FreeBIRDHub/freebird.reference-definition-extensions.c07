@@ -1,0 +1,44 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/subdomain.csv",
+      "rows_written": 55,
+      "semantic_type": "subdomain",
+      "sha256": "e0e12c1fd8fb28623f9449ab0d5df7840dad3d0464822fde4427bcf961ce0988",
+      "source_file": "artefacts/smcubes_artefacts/subdomain.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/subdomain_enumeration.csv",
+      "rows_written": 257,
+      "semantic_type": "subdomain_enumeration",
+      "sha256": "a89e205d1d9c1bd7ade5ed349cca7f16be082d148d941d27bd5379979d8ece2c",
+      "source_file": "artefacts/smcubes_artefacts/subdomain_enumeration.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.reference-definitions.c07",
+      "freebird.reference-definitions.shared"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.reference-definitions.c07": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "description": "C 07.00.a subdomains and their enumerations.",
+  "module_id": "freebird.reference-definition-extensions.c07",
+  "module_type": "reference_definition_extensions",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definition-extensions.c07"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
